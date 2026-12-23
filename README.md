@@ -1,3 +1,20 @@
+<p align="center"><img src="docs/banner.svg" alt="NormaCore Starter Kit" width="100%"></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"> <img src="https://img.shields.io/badge/MCP-444444?style=for-the-badge" alt="MCP"></p>
+
+## At a glance
+
+```mermaid
+flowchart LR
+n0["Plain-language task"] --> n1["Claude agent"] --> n2["MCP server"] --> n3{"Backend"}
+n3 --> n4["Digital twin"]
+n3 --> n5["Real arm"]
+classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
+class n0,n1,n2,n3,n4,n5 s
+```
+
+The hackathon result, with videos of the real arm, is in [elrobot-hackathon](https://github.com/Sushruths04/elrobot-hackathon).
+
 # NormaCore hackathon - ElRobot + Claude (HackLab Berlin, 21-22 Nov 2026)
 
 Setup notes: `bin/`, `vendor/` and `.venv` are NOT in git.
