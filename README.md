@@ -1,6 +1,6 @@
-<img src="docs/media/header.webp" width="100%" alt="NormaCore Starter Kit. What we prepared before ElRobot.">
+<img src="docs/media/header.webp" width="100%" alt="NormaCore Starter Kit. Setup files and tools prepared before ElRobot.">
 
-**This is the starter kit for [ElRobot](https://github.com/Sushruths04/elrobot-hackathon).** Same robot, same hackathon. Here is what we prepared before the event. The finished robot, its films and its results are all in the main project.
+This is the starter kit for [ElRobot](https://github.com/Sushruths04/elrobot-hackathon): what we prepared before the hackathon. The finished robot, its films and its results are in the main project.
 
 ### [Go to ElRobot](https://github.com/Sushruths04/elrobot-hackathon)
 
